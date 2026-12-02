@@ -1,10 +1,10 @@
 {
-  "version": "1.3.6",
-  "versionCode": 1306,
-  "tag": "v1.3.6",
-  "apkFile": "SICO-CaminoSelva-v1.3.6.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.6/SICO-CaminoSelva-v1.3.6.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.6",
-  "notes": "Generación, copia y envío en 1 toque (WhatsApp y menú nativo Android) del Link de Ubicación GPS en todos los siniestros, eventos, incidentes y solicitudes de patrulla del corredor, sincronizado con CRM Camino Selva.",
-  "publishedAt": "2026-12-02T02:08:00Z"
+  "version": "1.3.7",
+  "versionCode": 1307,
+  "tag": "v1.3.7",
+  "apkFile": "SICO-CaminoSelva-v1.3.7.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.7/SICO-CaminoSelva-v1.3.7.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.7",
+  "notes": "Motor nativo Android de alertas para Patrulla Vial: sonido de alta audibilidad (STREAM_ALARM + tono de notificación), vibración garantizada por patrón de emergencia, notificación Heads-Up, disparo inmediato de alertas pendientes al iniciar sesión y botón de 1 toque 'Probar Alerta' + silenciar/activar.",
+  "publishedAt": "2026-12-02T02:20:00Z"
 }
