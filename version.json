@@ -1,10 +1,10 @@
 {
-  "version": "1.3.3",
-  "versionCode": 1303,
-  "tag": "v1.3.3",
-  "apkFile": "SICO-CaminoSelva-v1.3.3.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.3/SICO-CaminoSelva-v1.3.3.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.3",
-  "notes": "Campo renombrado a 'Origen de Solicitud' con bloqueo de solo lectura para conductores de Patrulla Vial (cuando proviene del CRM, Operador de Estación de Peaje o móvil propio) y eliminación de opciones obsoletas (Llamada de usuario y CCO).",
-  "publishedAt": "2026-12-02T01:06:00Z"
+  "version": "1.3.4",
+  "versionCode": 1304,
+  "tag": "v1.3.4",
+  "apkFile": "SICO-CaminoSelva-v1.3.4.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.4/SICO-CaminoSelva-v1.3.4.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.4",
+  "notes": "Integración bidireccional en vivo con CRM Camino Selva: recepción de alertas de Solicitud de Asistencia de Patrulla por Peaje o a Todos los Peajes, toma en 1 toque creando automáticamente el Caso detallado en el CRM, y sincronización en tiempo real de todo el parte pericial, fases de calzada, NCOs y fotos con el CRM.",
+  "publishedAt": "2026-12-02T01:12:00Z"
 }
