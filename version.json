@@ -1,10 +1,10 @@
 {
-  "version": "1.3.8",
-  "versionCode": 1308,
-  "tag": "v1.3.8",
-  "apkFile": "SICO-CaminoSelva-v1.3.8.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.8/SICO-CaminoSelva-v1.3.8.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.8",
-  "notes": "Asignación automática de Patrulla, Turnos y Recorridos Prefijados por el Supervisor mediante Plantillas (n) por Estación de Peaje: al iniciar sesión, el Conductor de Patrulla ya recibe su móvil, turno, peaje y checkpoints asignados sin tener que tomar guardia manualmente.",
-  "publishedAt": "2026-12-02T03:09:00Z"
+  "version": "1.3.9",
+  "versionCode": 1309,
+  "tag": "v1.3.9",
+  "apkFile": "SICO-CaminoSelva-v1.3.9.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.9/SICO-CaminoSelva-v1.3.9.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.9",
+  "notes": "Desactivación de accesos rápidos por rol en login: autenticación exclusiva por usuario y contraseña con perfil/rol asignado automáticamente según la función (incluyendo conductores definidos en Plantillas por Peaje) y opción persistente 'Recordar usuario'.",
+  "publishedAt": "2026-12-02T09:15:00Z"
 }
