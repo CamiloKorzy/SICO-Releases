@@ -1,10 +1,10 @@
 {
-  "version": "1.3.11",
-  "versionCode": 1311,
-  "tag": "v1.3.11",
-  "apkFile": "SICO-CaminoSelva-v1.3.11.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.11/SICO-CaminoSelva-v1.3.11.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.11",
-  "notes": "Optimización minimalista del Muro de Comunicaciones (título compacto sin elementos superfluos, filtros en una sola línea y tarjetas optimizadas para móvil) y sincronización de Manuales + Ayuda Online.",
-  "publishedAt": "2026-12-02T10:04:00Z"
+  "version": "1.3.12",
+  "versionCode": 1312,
+  "tag": "v1.3.12",
+  "apkFile": "SICO-CaminoSelva-v1.3.12.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.12/SICO-CaminoSelva-v1.3.12.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.12",
+  "notes": "Simplificación de Intervenciones Activas: eliminación de 'Liberar Calzada', restricción de acciones en incidentes ajenos a 'Enviar Ubicación (WhatsApp)' y 'Sumarme para Intervenir', selector directo para que la patrulla interviniente sume otras patrullas colaboradoras y actualización de Manuales + Ayuda Online.",
+  "publishedAt": "2026-12-02T10:14:00Z"
 }
