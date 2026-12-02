@@ -1,10 +1,10 @@
 {
-  "version": "1.4.0",
-  "versionCode": 1400,
-  "tag": "v1.4.0",
-  "apkFile": "SICO-CaminoSelva-v1.4.0.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.0/SICO-CaminoSelva-v1.4.0.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.0",
-  "notes": "Unificación total de autenticación, perfiles RBAC (7 usuarios oficiales) y Plantillas por Peaje contra Supabase Auth + RLS (public.sico_users y public.sico_plantillas_peaje), revalidación real de sesiones y actualización de Manuales + Ayuda Online.",
-  "publishedAt": "2026-12-02T12:02:00Z"
+  "version": "1.4.1",
+  "versionCode": 1410,
+  "tag": "v1.4.1",
+  "apkFile": "SICO-CaminoSelva-v1.4.1.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.1/SICO-CaminoSelva-v1.4.1.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.1",
+  "notes": "Módulo Obras Corredor Noreste integrado (histórico WhatsApp Obras | CAMINO SELVA + carga detallada con GPS y fotos privadas) y rol SUPERVISOR_DNV de solo lectura para Vialidad Nacional.",
+  "publishedAt": "2026-12-02T12:15:00Z"
 }
