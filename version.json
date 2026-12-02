@@ -1,10 +1,10 @@
 {
-  "version": "1.3.2",
-  "versionCode": 1302,
-  "tag": "v1.3.2",
-  "apkFile": "SICO-CaminoSelva-v1.3.2.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.2/SICO-CaminoSelva-v1.3.2.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.2",
-  "notes": "Canal público de distribución de APK y actualizaciones automáticas (CamiloKorzy/SICO-Releases sin login de GitHub, manteniendo el código 100% privado), barra inferior Muro + Auxilio y Solicitudes CRM con link de ubicación GPS.",
-  "publishedAt": "2026-12-02T00:55:00Z"
+  "version": "1.3.3",
+  "versionCode": 1303,
+  "tag": "v1.3.3",
+  "apkFile": "SICO-CaminoSelva-v1.3.3.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.3/SICO-CaminoSelva-v1.3.3.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.3",
+  "notes": "Campo renombrado a 'Origen de Solicitud' con bloqueo de solo lectura para conductores de Patrulla Vial (cuando proviene del CRM, Operador de Estación de Peaje o móvil propio) y eliminación de opciones obsoletas (Llamada de usuario y CCO).",
+  "publishedAt": "2026-12-02T01:06:00Z"
 }
