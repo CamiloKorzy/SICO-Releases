@@ -5,6 +5,6 @@
   "apkFile": "SICO-CaminoSelva-v1.3.4.apk",
   "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.4/SICO-CaminoSelva-v1.3.4.apk",
   "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.4",
-  "notes": "Integración bidireccional en vivo con CRM Camino Selva: recepción de alertas de Solicitud de Asistencia de Patrulla por Peaje o a Todos los Peajes, toma en 1 toque creando automáticamente el Caso detallado en el CRM, y sincronización en tiempo real de todo el parte pericial, fases de calzada, NCOs y fotos con el CRM.",
-  "publishedAt": "2026-12-02T01:12:00Z"
+  "notes": "Corrección definitiva del teclado Android (eliminación del doble padding/pantalla verde al escribir en formularios delegando insets de barras y teclado al plugin nativo SystemBars de Capacitor 8) y bloqueo en modo solo lectura de 'Agente / Operador que Reporta' cuando proviene del CRM, Operador de Peaje o Conductor de Patrulla.",
+  "publishedAt": "2026-12-02T01:38:00Z"
 }
