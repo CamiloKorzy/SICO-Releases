@@ -1,10 +1,10 @@
 {
-  "version": "1.3.5",
-  "versionCode": 1305,
-  "tag": "v1.3.5",
-  "apkFile": "SICO-CaminoSelva-v1.3.5.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.5/SICO-CaminoSelva-v1.3.5.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.5",
-  "notes": "Móvil Titular Asignado bloqueado en solo lectura para operadores de patrulla (no modificable al tomar el caso), selector para sumar otros Móviles Colaboradores / Fuerzas de Apoyo en el parte y botón de 1 toque 'Sumarme como Colaborador' para que otras patrullas se sumen a casos activos.",
-  "publishedAt": "2026-12-02T01:49:00Z"
+  "version": "1.3.6",
+  "versionCode": 1306,
+  "tag": "v1.3.6",
+  "apkFile": "SICO-CaminoSelva-v1.3.6.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.6/SICO-CaminoSelva-v1.3.6.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.6",
+  "notes": "Generación, copia y envío en 1 toque (WhatsApp y menú nativo Android) del Link de Ubicación GPS en todos los siniestros, eventos, incidentes y solicitudes de patrulla del corredor, sincronizado con CRM Camino Selva.",
+  "publishedAt": "2026-12-02T02:08:00Z"
 }
