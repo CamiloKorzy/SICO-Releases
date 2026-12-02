@@ -1,10 +1,10 @@
 {
-  "version": "1.3.9",
-  "versionCode": 1309,
-  "tag": "v1.3.9",
-  "apkFile": "SICO-CaminoSelva-v1.3.9.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.9/SICO-CaminoSelva-v1.3.9.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.9",
-  "notes": "Desactivación de accesos rápidos por rol en login: autenticación exclusiva por usuario y contraseña con perfil/rol asignado automáticamente según la función (incluyendo conductores definidos en Plantillas por Peaje) y opción persistente 'Recordar usuario'.",
-  "publishedAt": "2026-12-02T09:15:00Z"
+  "version": "1.3.10",
+  "versionCode": 1310,
+  "tag": "v1.3.10",
+  "apkFile": "SICO-CaminoSelva-v1.3.10.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.10/SICO-CaminoSelva-v1.3.10.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.10",
+  "notes": "Actualización integral de Manuales de Usuario y Ayuda Online integrada (nueva pestaña de Patrulla Vial, Plantillas por Peaje, Alertas con sonido/vibración, Móviles Colaboradores, Link GPS 1-toque, acceso por usuario + Recordar usuario y Manual descargable sincronizado).",
+  "publishedAt": "2026-12-02T09:58:00Z"
 }
