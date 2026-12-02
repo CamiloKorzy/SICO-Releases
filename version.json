@@ -1,10 +1,10 @@
 {
-  "version": "1.3.13",
-  "versionCode": 1313,
-  "tag": "v1.3.13",
-  "apkFile": "SICO-CaminoSelva-v1.3.13.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.3.13/SICO-CaminoSelva-v1.3.13.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.3.13",
-  "notes": "Activación práctica del permiso de ubicación GPS en 1 toque en Android (vuelve a pedir permiso nativo o abre Ajustes de la App con re-captura automática, eliminando el aviso del candado de Chrome) + botón alternativo 'Usar Ubicación por Ruta/Km' y actualización de Manuales + Ayuda Online.",
-  "publishedAt": "2026-12-02T10:22:00Z"
+  "version": "1.4.0",
+  "versionCode": 1400,
+  "tag": "v1.4.0",
+  "apkFile": "SICO-CaminoSelva-v1.4.0.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.0/SICO-CaminoSelva-v1.4.0.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.0",
+  "notes": "Unificación total de autenticación, perfiles RBAC (7 usuarios oficiales) y Plantillas por Peaje contra Supabase Auth + RLS (public.sico_users y public.sico_plantillas_peaje), revalidación real de sesiones y actualización de Manuales + Ayuda Online.",
+  "publishedAt": "2026-12-02T12:02:00Z"
 }
