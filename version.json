@@ -1,10 +1,10 @@
 {
-  "version": "1.4.1",
-  "versionCode": 1410,
-  "tag": "v1.4.1",
-  "apkFile": "SICO-CaminoSelva-v1.4.1.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.1/SICO-CaminoSelva-v1.4.1.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.1",
-  "notes": "Módulo Obras Corredor Noreste integrado (histórico WhatsApp Obras | CAMINO SELVA + carga detallada con GPS y fotos privadas) y rol SUPERVISOR_DNV de solo lectura para Vialidad Nacional.",
-  "publishedAt": "2026-12-02T12:15:00Z"
+  "version": "1.4.2",
+  "versionCode": 1420,
+  "tag": "v1.4.2",
+  "apkFile": "SICO-CaminoSelva-v1.4.2.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.2/SICO-CaminoSelva-v1.4.2.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.2",
+  "notes": "Configuración de Patrullas Viales asignadas por Estación de Peaje en Supabase (public.sico_patrullas_flota con RLS) e integración segura con la plataforma GPS Street Z (Taller Hub) mediante vínculo automático por Dominio/Patente.",
+  "publishedAt": "2026-12-06T21:40:00Z"
 }
