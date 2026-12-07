@@ -1,10 +1,10 @@
 {
-  "version": "1.4.2",
-  "versionCode": 1420,
-  "tag": "v1.4.2",
-  "apkFile": "SICO-CaminoSelva-v1.4.2.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.2/SICO-CaminoSelva-v1.4.2.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.2",
-  "notes": "Configuración de Patrullas Viales asignadas por Estación de Peaje en Supabase (public.sico_patrullas_flota con RLS) e integración segura con la plataforma GPS Street Z (Taller Hub) mediante vínculo automático por Dominio/Patente.",
-  "publishedAt": "2026-12-06T21:40:00Z"
+  "version": "1.4.3",
+  "versionCode": 1430,
+  "tag": "v1.4.3",
+  "apkFile": "SICO-CaminoSelva-v1.4.3.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.3/SICO-CaminoSelva-v1.4.3.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.3",
+  "notes": "Integración GPS Street Z unificada entre SICO y CRM Camino Selva: vista de ubicación en vivo para Supervisor de Peaje, registro de tracking histórico deduplicado con exportación CSV y control/auditoría automática de excesos de velocidad.",
+  "publishedAt": "2026-12-07T18:10:00Z"
 }
