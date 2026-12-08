@@ -1,10 +1,10 @@
 {
-  "version": "1.4.7",
-  "versionCode": 1470,
-  "tag": "v1.4.7",
-  "apkFile": "SICO-CaminoSelva-v1.4.7.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.7/SICO-CaminoSelva-v1.4.7.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.7",
-  "notes": "Padrón oficial ajustado a las 4 Estaciones de Peaje (Santa Ana, Ituzaingó, Paraje Fachinal y Colonia Victoria — eliminada toda referencia a Pórtico Garuhapé) y los 4 móviles asignados a patrullaje: CS-02, CS-03, CS-04 y CS-05.",
-  "publishedAt": "2026-12-08T22:53:00Z"
+  "version": "1.4.8",
+  "versionCode": 1480,
+  "tag": "v1.4.8",
+  "apkFile": "SICO-CaminoSelva-v1.4.8.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.8/SICO-CaminoSelva-v1.4.8.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.8",
+  "notes": "Nueva Central de Control de Patrullas con mapa geográfico interactivo (Leaflet: Claro, Calles y Satélite), despacho directo, modo pantalla completa con panel lateral, traza GPS real y purga total de móviles e historiales ficticios (100% flota real CS-02, CS-03, CS-04 y CS-05).",
+  "publishedAt": "2026-12-08T23:15:00Z"
 }
