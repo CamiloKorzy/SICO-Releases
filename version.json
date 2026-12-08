@@ -1,10 +1,10 @@
 {
-  "version": "1.4.6",
-  "versionCode": 1460,
-  "tag": "v1.4.6",
-  "apkFile": "SICO-CaminoSelva-v1.4.6.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.6/SICO-CaminoSelva-v1.4.6.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.6",
-  "notes": "Padrón oficial de Patrullas Camino Selva CS-01 a CS-06 cargado en Supabase con patentes e IMEIs reales de Street Z y pines dinámicos proyectados en el Mapa Operativo.",
-  "publishedAt": "2026-12-08T22:42:00Z"
+  "version": "1.4.7",
+  "versionCode": 1470,
+  "tag": "v1.4.7",
+  "apkFile": "SICO-CaminoSelva-v1.4.7.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.7/SICO-CaminoSelva-v1.4.7.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.7",
+  "notes": "Padrón oficial ajustado a las 4 Estaciones de Peaje (Santa Ana, Ituzaingó, Paraje Fachinal y Colonia Victoria — eliminada toda referencia a Pórtico Garuhapé) y los 4 móviles asignados a patrullaje: CS-02, CS-03, CS-04 y CS-05.",
+  "publishedAt": "2026-12-08T22:53:00Z"
 }
