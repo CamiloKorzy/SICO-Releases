@@ -1,10 +1,10 @@
 {
-  "version": "1.4.5",
-  "versionCode": 1450,
-  "tag": "v1.4.5",
-  "apkFile": "SICO-CaminoSelva-v1.4.5.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.5/SICO-CaminoSelva-v1.4.5.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.5",
-  "notes": "Integración GPS Street Z centralizada exclusivamente en SICO (API serverless nativa /api/gps/patrols + Edge Function sico-streetz-gps para Patrullas por Peaje, Mapa Operativo ampliable, Tracking y Control de Excesos). CRM Camino Selva solo consulta cercanía de patrullas a SICO al despachar asistencias.",
-  "publishedAt": "2026-12-08T22:32:00Z"
+  "version": "1.4.6",
+  "versionCode": 1460,
+  "tag": "v1.4.6",
+  "apkFile": "SICO-CaminoSelva-v1.4.6.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.6/SICO-CaminoSelva-v1.4.6.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.6",
+  "notes": "Padrón oficial de Patrullas Camino Selva CS-01 a CS-06 cargado en Supabase con patentes e IMEIs reales de Street Z y pines dinámicos proyectados en el Mapa Operativo.",
+  "publishedAt": "2026-12-08T22:42:00Z"
 }
