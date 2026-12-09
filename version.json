@@ -1,10 +1,10 @@
 {
-  "version": "1.4.8",
-  "versionCode": 1480,
-  "tag": "v1.4.8",
-  "apkFile": "SICO-CaminoSelva-v1.4.8.apk",
-  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.8/SICO-CaminoSelva-v1.4.8.apk",
-  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.8",
-  "notes": "Nueva Central de Control de Patrullas con mapa geográfico interactivo (Leaflet: Claro, Calles y Satélite), despacho directo, modo pantalla completa con panel lateral, traza GPS real y purga total de móviles e historiales ficticios (100% flota real CS-02, CS-03, CS-04 y CS-05).",
-  "publishedAt": "2026-12-08T23:15:00Z"
+  "version": "1.4.9",
+  "versionCode": 1490,
+  "tag": "v1.4.9",
+  "apkFile": "SICO-CaminoSelva-v1.4.9.apk",
+  "apkUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/download/v1.4.9/SICO-CaminoSelva-v1.4.9.apk",
+  "releaseUrl": "https://github.com/CamiloKorzy/SICO-Releases/releases/tag/v1.4.9",
+  "notes": "Fix crítico del mapa de la Central de Control: reemplazo de capa Carto (API key requerida) por cartografía libre sin API key (Esri Claro con etiquetas, OpenStreetMap Calles y Esri Satélite) y auto-encuadre inteligente con ResizeObserver para mostrar RN 12, RN 105, los 4 Peajes y CS-02..CS-05 al instante.",
+  "publishedAt": "2026-12-09T00:45:00Z"
 }
